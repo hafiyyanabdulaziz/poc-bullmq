@@ -1,2 +1,7 @@
 .vscode/
 node_modules/
+pdf/
+uploads/
+database.database
+database.db-shm
+database.db-wal
